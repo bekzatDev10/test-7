@@ -1,4 +1,4 @@
-import type {Hero} from "../types.ts";
+import type { Hero } from "../types.ts";
 
 interface Props {
     hero: Hero;
@@ -7,6 +7,7 @@ interface Props {
 
 const HeroItem = ({  hero, onAdds}:Props) => {
     const {name, image, id , price} = hero;
+
     return (
         <>
             <button onClick={() => onAdds(id)}>
